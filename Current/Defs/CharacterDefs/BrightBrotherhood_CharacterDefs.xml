@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!--__________ Bright Brotherhood __________-->
+
+    <!-- Jason Bright -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_Bright_Jason_Bright</defName>
+        <pawnKind>FCP_Unique_Pawnkind_Jason_Bright</pawnKind>
+        <faction>FCP_Faction_Bright_Brotherhood</faction>
+        <xenotype>FCP_Xenotype_Ghoul_GlowingOne_Stable</xenotype>
+        <roles>
+            <li Class="FCP.Core.CharacterRole_FactionLeader">
+                <seniority>1000</seniority>
+            </li>
+        </roles>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <firstName>Jason</firstName>
+                <lastName>Bright</lastName>
+                <nickname>Jason</nickname>
+                <gender>Male</gender>
+                <age>110</age>
+                <chronologicalAge>236</chronologicalAge>
+            </li>
+            <li Class="FCP.Core.CharacterUniqueItemDefinition">
+                <uniqueItem>FCP_Apparel_Jason_Bright</uniqueItem>
+            </li>
+            <li Class="FCP.Core.CharacterUniqueItemDefinition" MayRequire="Rick.FCP.EnergyWeapons">
+                <uniqueItem>FCP_Gun_Plasma_Defender</uniqueItem>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- Chris Haversam -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_Bright_Chris_Haversam</defName>
+        <pawnKind>FCP_Unique_Pawnkind_Chris_Haversam</pawnKind>
+        <faction>FCP_Faction_Bright_Brotherhood</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <firstName>Chris</firstName>
+                <lastName>Haversam</lastName>
+                <nickname>Chris</nickname>
+                <gender>Male</gender>
+                <age>36</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairDef>Bald</hairDef>
+                <beardDef>NoBeard</beardDef>
+                <bodyTypeDef>Male</bodyTypeDef>
+            </li>
+            <li Class="FCP.Core.CharacterUniqueItemDefinition" MayRequire="Rick.FCP.Wastelanders">
+                <uniqueItem>FCP_Apparel_Lab_Coat_Capital</uniqueItem>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- Harland -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_Bright_Harland</defName>
+        <pawnKind>FCP_Unique_Pawnkind_Harland</pawnKind>
+        <faction>FCP_Faction_Bright_Brotherhood</faction>
+        <xenotype>FCP_Xenotype_Ghoul</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <firstName>Harland</firstName>
+                <lastName></lastName>
+                <nickname>Harland</nickname>
+                <gender>Male</gender>
+                <age>95</age>
+                <chronologicalAge>228</chronologicalAge>
+            </li>
+            <li Class="FCP.Core.CharacterUniqueItemDefinition" MayRequire="Rick.FCP.Wastelanders">
+                <uniqueItem>FCP_Apparel_Merc_Cruiser_Outfit</uniqueItem>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+</Defs>

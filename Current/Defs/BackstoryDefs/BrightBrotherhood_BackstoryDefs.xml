@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!--__________ Bright Brotherhood Backstories __________-->
+
+    <!--_____ Follower Childhoods _____-->
+
+    <!-- Pre-war Suburban Kid -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Follower_Suburban_Kid</defName>
+        <identifier>FCP_Backstory_Bright_Follower_Suburban_Kid</identifier>
+        <slot>Childhood</slot>
+        <title>Suburban Kid</title>
+        <titleShort>Suburbanite</titleShort>
+        <description>[PAWN_nameDef] grew up on a quiet street of identical houses, practicing duck-and-cover drills at school and watching rocket launches on the family television. Nobody on that street believed the bombs would really fall.</description>
+        <skillGains>
+            <Social>2</Social>
+            <Intellectual>1</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Follower_Child</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Pre-war Choir Child -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Follower_Choir_Child</defName>
+        <identifier>FCP_Backstory_Bright_Follower_Choir_Child</identifier>
+        <slot>Childhood</slot>
+        <title>Choir Child</title>
+        <titleShort>Chorister</titleShort>
+        <description>Every Sunday [PAWN_nameDef] sang in a church choir while [PAWN_possessive] parents prayed for the war to end. The church is long gone, but the hymns stuck.</description>
+        <skillGains>
+            <Social>2</Social>
+            <Artistic>2</Artistic>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Follower_Child</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Pre-war Farm Kid -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Follower_Farm_Kid</defName>
+        <identifier>FCP_Backstory_Bright_Follower_Farm_Kid</identifier>
+        <slot>Childhood</slot>
+        <title>Farm Kid</title>
+        <titleShort>Farm Kid</titleShort>
+        <description>[PAWN_nameDef] was raised on a farm out past the edge of town, up before dawn to feed the animals and too tired at night to worry about the news from China.</description>
+        <skillGains>
+            <Plants>3</Plants>
+            <Animals>2</Animals>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Follower_Child</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!--_____ Follower Adulthoods _____-->
+
+    <!-- Bright Follower -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Follower</defName>
+        <identifier>FCP_Backstory_Bright_Follower</identifier>
+        <slot>Adulthood</slot>
+        <title>Bright Follower</title>
+        <titleShort>Follower</titleShort>
+        <description>After two centuries of being shot at by smoothskins, [PAWN_nameDef] heard Jason Bright preach about the Far Beyond and finally had something to hope for. [PAWN_pronoun] put on the robe and has been waiting for the Great Journey ever since.</description>
+        <skillGains>
+            <Social>2</Social>
+            <Shooting>2</Shooting>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Follower</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Pilgrim -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Pilgrim</defName>
+        <identifier>FCP_Backstory_Bright_Pilgrim</identifier>
+        <slot>Adulthood</slot>
+        <title>Pilgrim</title>
+        <titleShort>Pilgrim</titleShort>
+        <description>[PAWN_nameDef] crossed half the Mojave on foot after hearing that a glowing prophet was gathering ghouls in the mountains. [PAWN_pronoun] still has the blisters and still thinks it was worth it.</description>
+        <skillGains>
+            <Melee>2</Melee>
+            <Plants>2</Plants>
+            <Medicine>1</Medicine>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Follower</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Rocket Hand -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Rocket_Hand</defName>
+        <identifier>FCP_Backstory_Bright_Rocket_Hand</identifier>
+        <slot>Adulthood</slot>
+        <title>Rocket Hand</title>
+        <titleShort>Rocket Hand</titleShort>
+        <description>[PAWN_nameDef] spent years hauling scrap and wiring up the old REPCONN rockets under Chris Haversam's shouting. [PAWN_pronoun] doesn't understand half of what [PAWN_pronoun] built, but [PAWN_pronoun] knows which end the holy fire comes out of.</description>
+        <skillGains>
+            <Construction>3</Construction>
+            <Crafting>3</Crafting>
+            <Intellectual>1</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Follower</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Checkpoint Guard -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Checkpoint_Guard</defName>
+        <identifier>FCP_Backstory_Bright_Checkpoint_Guard</identifier>
+        <slot>Adulthood</slot>
+        <title>Checkpoint Guard</title>
+        <titleShort>Guard</titleShort>
+        <description>Somebody had to stand behind the sandbags at the REPCONN gate with a laser rifle, and [PAWN_nameDef] drew the job. [PAWN_pronoun] has turned away raiders, curious prospectors and at least one lost caravan, and prays for every one of them afterward.</description>
+        <skillGains>
+            <Shooting>4</Shooting>
+            <Social>-1</Social>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Follower</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Basement Survivor -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Basement_Survivor</defName>
+        <identifier>FCP_Backstory_Bright_Basement_Survivor</identifier>
+        <slot>Adulthood</slot>
+        <title>Basement Survivor</title>
+        <titleShort>Survivor</titleShort>
+        <description>[PAWN_nameDef] was down in the REPCONN basement when the Nightkin came out of nowhere, and nearly half the flock never came back up. [PAWN_pronoun] still won't go below the first floor and calls the super mutants demons, the same as Jason does.</description>
+        <skillGains>
+            <Melee>2</Melee>
+            <Shooting>2</Shooting>
+            <Medicine>2</Medicine>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Follower</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!--_____ Characters _____-->
+
+    <!-- Jason Bright -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Jason_Bright_Child</defName>
+        <identifier>FCP_Backstory_Bright_Jason_Bright_Child</identifier>
+        <slot>Childhood</slot>
+        <title>Pre-war Boy</title>
+        <titleShort>Boy</titleShort>
+        <description>[PAWN_nameDef] grew up before the Great War, long before anyone called him a prophet. He never talks about those years, and the flock has learned not to ask.</description>
+        <skillGains>
+            <Social>2</Social>
+            <Intellectual>2</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Jason_Bright_Child</li>
+        </spawnCategories>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <possessions />
+    </BackstoryDef>
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Jason_Bright_Adult</defName>
+        <identifier>FCP_Backstory_Bright_Jason_Bright_Adult</identifier>
+        <slot>Adulthood</slot>
+        <title>Prophet of the Far Beyond</title>
+        <titleShort>Prophet</titleShort>
+        <description>[PAWN_nameDef] became a glowing one and, against all odds, kept his mind. Then the visions came: a place of light and healing beyond the sky, and the rockets that would take his people there. The ghouls who gathered around him named him their leader and took his name for their brotherhood. He hates the violence and bigotry of smoothskins, but he still believes the Creator sends some of them to make amends.</description>
+        <skillGains>
+            <Social>8</Social>
+            <Intellectual>3</Intellectual>
+            <Shooting>3</Shooting>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Jason_Bright_Adult</li>
+        </spawnCategories>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Chris Haversam -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Chris_Haversam_Child</defName>
+        <identifier>FCP_Backstory_Bright_Chris_Haversam_Child</identifier>
+        <slot>Childhood</slot>
+        <title>Vault 34 Kid</title>
+        <titleShort>Vault Kid</titleShort>
+        <description>[PAWN_nameDef] was born and raised in Vault 34, where the reactor hummed behind every wall and the adults joked about what it was doing to them. He took the jokes more seriously than anyone.</description>
+        <skillGains>
+            <Intellectual>3</Intellectual>
+            <Crafting>2</Crafting>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Chris_Haversam_Child</li>
+        </spawnCategories>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <possessions />
+    </BackstoryDef>
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Chris_Haversam_Adult</defName>
+        <identifier>FCP_Backstory_Bright_Chris_Haversam_Adult</identifier>
+        <slot>Adulthood</slot>
+        <title>Rocket Engineer</title>
+        <titleShort>Engineer</titleShort>
+        <description>[PAWN_nameDef] was a reactor engineer in Vault 34 until his hair started falling out. Sure the radiation was turning him into a ghoul, he fled the vault and found the one group that would take a ghoul in. Jason Bright knew at a glance that Chris was human and let him join anyway. Now Chris runs the rocket project, growls at every smoothskin who wanders in, and is the only one in the brotherhood who doesn't know what he really is.</description>
+        <skillGains>
+            <Intellectual>6</Intellectual>
+            <Crafting>5</Crafting>
+            <Construction>3</Construction>
+            <Social>-3</Social>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Chris_Haversam_Adult</li>
+        </spawnCategories>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Harland -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Harland_Child</defName>
+        <identifier>FCP_Backstory_Bright_Harland_Child</identifier>
+        <slot>Childhood</slot>
+        <title>Backwoods Plinker</title>
+        <titleShort>Plinker</titleShort>
+        <description>Before the war [PAWN_nameDef] spent his summers shooting cans off fence posts with an old rifle. It was the most useful thing anyone ever taught him.</description>
+        <skillGains>
+            <Shooting>3</Shooting>
+            <Animals>1</Animals>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Harland_Child</li>
+        </spawnCategories>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <possessions />
+    </BackstoryDef>
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_Bright_Harland_Adult</defName>
+        <identifier>FCP_Backstory_Bright_Harland_Adult</identifier>
+        <slot>Adulthood</slot>
+        <title>Reluctant Brother</title>
+        <titleShort>Sharpshooter</titleShort>
+        <description>[PAWN_nameDef] says he joined the Bright Brotherhood for the ghoulettes, and he has never worn the robe or taken the sermons seriously. When the Nightkin hit the REPCONN basement he got cut off in a storage room and lived for weeks on radroach meat and water dripping from the pipes, refusing to leave until he knew what happened to his friend. He's partial to living, and he's a good shot.</description>
+        <skillGains>
+            <Shooting>6</Shooting>
+            <Social>2</Social>
+            <Cooking>1</Cooking>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_Bright_Harland_Adult</li>
+        </spawnCategories>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <possessions />
+    </BackstoryDef>
+
+</Defs>

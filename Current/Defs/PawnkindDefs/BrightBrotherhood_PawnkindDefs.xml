@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!--__________ Bright Brotherhood Pawnkinds __________-->
+
+    <!--_____ Base _____-->
+
+    <PawnKindDef Name="FCP_BrightkindBase" ParentName="FCP_GhoulkindBase" Abstract="True">
+        <defaultFactionDef>FCP_Faction_Bright_Brotherhood</defaultFactionDef>
+        <chronologicalAgeRange>210~260</chronologicalAgeRange>
+        <chemicalAddictionChance>0.05</chemicalAddictionChance>
+        <itemQuality>Normal</itemQuality>
+        <gearHealthRange>0.5~0.9</gearHealthRange>
+        <apparelMoney>9999999</apparelMoney>
+        <apparelTags Inherit="False">
+            <li>FCP_Bright_Brotherhood</li>
+        </apparelTags>
+        <apparelDisallowTags Inherit="False" />
+        <apparelRequired>
+            <li>FCP_Apparel_Bright_Brotherhood_Robe</li>
+        </apparelRequired>
+        <weaponMoney>800~1250</weaponMoney>
+        <weaponTags>
+            <li>FCP_Laser_Weapon</li>
+        </weaponTags>
+        <backstoryFiltersOverride Inherit="False">
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_Bright_Follower_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_Bright_Follower</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+        <initialWillRange>3~5</initialWillRange>
+        <initialResistanceRange>15~25</initialResistanceRange>
+    </PawnKindDef>
+
+    <!--_____ Bright Follower _____-->
+
+    <PawnKindDef ParentName="FCP_BrightkindBase">
+        <defName>FCP_Pawnkind_Bright_Follower</defName>
+        <label>Bright follower</label>
+        <labelPlural>Bright followers</labelPlural>
+        <combatPower>45</combatPower>
+    </PawnKindDef>
+
+    <!--_____ Unique Characters _____-->
+
+    <PawnKindDef Name="FCP_Bright_UniqueCharacterBase" ParentName="FCP_BrightkindBase" Abstract="True">
+        <showInDebugSpawner>false</showInDebugSpawner>
+        <gearHealthRange>0.8~1.0</gearHealthRange>
+        <apparelRequired Inherit="False" />
+        <initialWillRange>8~12</initialWillRange>
+        <initialResistanceRange>30~50</initialResistanceRange>
+    </PawnKindDef>
+
+    <!-- Jason Bright -->
+
+    <PawnKindDef ParentName="FCP_Bright_UniqueCharacterBase">
+        <defName>FCP_Unique_Pawnkind_Jason_Bright</defName>
+        <label>Jason Bright</label>
+        <factionLeader>true</factionLeader>
+        <combatPower>110</combatPower>
+        <itemQuality>Good</itemQuality>
+        <xenotypeSet Inherit="False">
+            <xenotypeChances>
+                <FCP_Xenotype_Ghoul_GlowingOne_Stable>1</FCP_Xenotype_Ghoul_GlowingOne_Stable>
+            </xenotypeChances>
+        </xenotypeSet>
+        <apparelTags Inherit="False">
+            <li>FCP_Ghoul_Apparel</li>
+        </apparelTags>
+        <apparelRequired>
+            <li>FCP_Apparel_Jason_Bright</li>
+        </apparelRequired>
+        <weaponMoney>0</weaponMoney>
+        <backstoryFiltersOverride Inherit="False">
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_Bright_Jason_Bright_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_Bright_Jason_Bright_Adult</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+    </PawnKindDef>
+
+    <!-- Chris Haversam -->
+
+    <PawnKindDef ParentName="FCP_Bright_UniqueCharacterBase">
+        <defName>FCP_Unique_Pawnkind_Chris_Haversam</defName>
+        <label>Chris Haversam</label>
+        <combatPower>60</combatPower>
+        <xenotypeSet Inherit="False">
+            <xenotypeChances>
+                <Baseliner>1</Baseliner>
+            </xenotypeChances>
+        </xenotypeSet>
+        <minGenerationAge>30</minGenerationAge>
+        <maxGenerationAge>45</maxGenerationAge>
+        <chronologicalAgeRange>30~45</chronologicalAgeRange>
+        <apparelRequired>
+            <li>FCP_Apparel_Bright_Brotherhood_Robe</li>
+        </apparelRequired>
+        <weaponTags Inherit="False">
+            <li>FCP_10mm_Pistol</li>
+        </weaponTags>
+        <backstoryFiltersOverride Inherit="False">
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_Bright_Chris_Haversam_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_Bright_Chris_Haversam_Adult</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+    </PawnKindDef>
+
+    <!-- Harland -->
+
+    <PawnKindDef ParentName="FCP_Bright_UniqueCharacterBase">
+        <defName>FCP_Unique_Pawnkind_Harland</defName>
+        <label>Harland</label>
+        <combatPower>70</combatPower>
+        <apparelMoney>200~400</apparelMoney>
+        <apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+        <apparelTags Inherit="False">
+            <li>IndustrialBasic</li>
+        </apparelTags>
+        <weaponTags Inherit="False">
+            <li>FCP_Scoped_Hunting_Rifle</li>
+        </weaponTags>
+        <backstoryFiltersOverride Inherit="False">
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_Bright_Harland_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_Bright_Harland_Adult</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+    </PawnKindDef>
+
+</Defs>

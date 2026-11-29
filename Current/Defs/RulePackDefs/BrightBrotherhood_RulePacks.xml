@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!--__________ Bright Brotherhood Rule Packs __________-->
+
+    <!-- Deity Namer -->
+
+    <RulePackDef>
+        <defName>FCP_NamerDeity_Bright_Brotherhood</defName>
+        <include>
+            <li>GlobalUtility</li>
+        </include>
+        <rulePack>
+            <rulesStrings>
+                <li>r_deityName(p=10)->The Creator</li>
+                <li>r_deityName->The Creator Above</li>
+                <li>r_deityName->The Creator of the Far Beyond</li>
+            </rulesStrings>
+        </rulePack>
+    </RulePackDef>
+
+    <!-- Deity Type Maker -->
+
+    <RulePackDef>
+        <defName>FCP_DeityTypeMaker_Bright_Brotherhood</defName>
+        <rulePack>
+            <rulesStrings>
+                <li>r_deityType->Keeper of the Far Beyond</li>
+                <li>r_deityType->Giver of Visions</li>
+            </rulesStrings>
+        </rulePack>
+    </RulePackDef>
+
+</Defs>

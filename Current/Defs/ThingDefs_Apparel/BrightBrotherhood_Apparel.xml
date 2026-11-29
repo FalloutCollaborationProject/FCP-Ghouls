@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!--__________ Bright Brotherhood Apparel __________-->
+
+    <!-- Jason Bright's Outfit -->
+
+    <ThingDef ParentName="FCP_Apparel_Base">
+        <defName>FCP_Apparel_Jason_Bright</defName>
+        <label>Jason Bright's Outfit</label>
+        <description>The suit Jason Bright wears to lead his flock. It started life as a gambler's outfit and has been patched and faded for two centuries since, and he never bothered with the tie.</description>
+        <useHitPoints>false</useHitPoints>
+        <graphicData>
+            <texPath>Things/Apparel/BrightBrotherhood/JasonBright/FCP_Bright_Brotherhood_Leaders_Suit</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>0.90</drawSize>
+        </graphicData>
+        <smeltable>false</smeltable>
+        <statBases>
+            <MaxHitPoints>120</MaxHitPoints>
+            <WorkToMake>6000</WorkToMake>
+            <ArmorRating_Sharp>0.07</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.04</ArmorRating_Blunt>
+            <Mass>2</Mass>
+            <MarketValue>10000</MarketValue>
+            <Insulation_Cold>3.0</Insulation_Cold>
+            <Insulation_Heat>2.3</Insulation_Heat>
+            <EquipDelay>3</EquipDelay>
+            <DeteriorationRate>0</DeteriorationRate>
+            <Flammability>0</Flammability>
+        </statBases>
+        <equippedStatOffsets>
+            <ToxicResistance>0.40</ToxicResistance>
+        </equippedStatOffsets>
+        <apparel>
+            <bodyPartGroups>
+                <li>Torso</li>
+                <li>Shoulders</li>
+                <li>Arms</li>
+                <li>Legs</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Things/Apparel/BrightBrotherhood/JasonBright/FCP_Bright_Brotherhood_Leaders_Suit</wornGraphicPath>
+            <layers>
+                <li>OnSkin</li>
+            </layers>
+            <tags>
+                <li>FCP_Ghoul_Apparel</li>
+            </tags>
+        </apparel>
+        <comps>
+            <li Class="FCP.Core.CompProperties_LabelColored">
+                <rarity>Unique</rarity>
+            </li>
+        </comps>
+        <modExtensions>
+            <li Class="FCP.Core.UniqueThingExtension" />
+        </modExtensions>
+    </ThingDef>
+
+    <!-- Bright Brotherhood Robe -->
+
+    <ThingDef ParentName="FCP_Apparel_Makeable_Base">
+        <defName>FCP_Apparel_Bright_Brotherhood_Robe</defName>
+        <label>Bright Brotherhood Robe</label>
+        <description>A plain hooded robe worn by Jason Bright's followers, cut much like a Brotherhood of Steel scribe's robe but tattered and dyed a brownish green. The faithful wear them every day while they wait for the Great Journey.</description>
+        <graphicData>
+            <texPath>Things/Apparel/BrightBrotherhood/Robe/FCP_Bright_Brotherhood_Robe</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>0.90</drawSize>
+        </graphicData>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>4</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <costList>
+            <Cloth>70</Cloth>
+        </costList>
+        <statBases>
+            <MaxHitPoints>100</MaxHitPoints>
+            <WorkToMake>6000</WorkToMake>
+            <ArmorRating_Sharp>0.06</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.03</ArmorRating_Blunt>
+            <Mass>2</Mass>
+            <Insulation_Cold>3.0</Insulation_Cold>
+            <Insulation_Heat>2.3</Insulation_Heat>
+            <EquipDelay>3</EquipDelay>
+        </statBases>
+        <apparel>
+            <bodyPartGroups>
+                <li>Torso</li>
+                <li>Shoulders</li>
+                <li>Arms</li>
+                <li>Legs</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Things/Apparel/BrightBrotherhood/Robe/FCP_Bright_Brotherhood_Robe</wornGraphicPath>
+            <layers>
+                <li>OnSkin</li>
+            </layers>
+            <tags>
+                <li>FCP_Ghoul_Apparel</li>
+                <li>FCP_Bright_Brotherhood</li>
+            </tags>
+        </apparel>
+        <comps>
+            <li Class="FCP.Core.CompProperties_LabelColored">
+                <rarity>Common</rarity>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs>

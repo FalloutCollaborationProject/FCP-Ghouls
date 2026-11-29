@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!--__________ Bright Brotherhood Memes __________-->
+
+    <!-- Structure -->
+
+    <MemeDef>
+        <defName>FCP_Structure_Bright_Brotherhood</defName>
+        <label>the Creator</label>
+        <description>The Creator has no body and no temple. It speaks through visions, and it has promised the faithful a home in the Far Beyond, a place of light and healing where no ghoul is hunted for what the bombs made of them.</description>
+        <category>Structure</category>
+        <groupDef>Theist_Abstract</groupDef>
+        <iconPath>UI/Structures/AbstractTheist</iconPath>
+        <impact>0</impact>
+        <worshipRoomLabel>chapel</worshipRoomLabel>
+        <randomizationSelectionWeightFactor>0</randomizationSelectionWeightFactor>
+        <hiddenInChooseMemes>true</hiddenInChooseMemes>
+        <deityCount>1</deityCount>
+        <deityNameMakerOverride>FCP_NamerDeity_Bright_Brotherhood</deityNameMakerOverride>
+        <deityTypeMakerOverride>FCP_DeityTypeMaker_Bright_Brotherhood</deityTypeMakerOverride>
+        <generalRules>
+            <rulesStrings>
+                <li>memeCreed->brotherhood</li>
+                <li>memeCreed->flock</li>
+                <li>memeHyphenPrefix->bright</li>
+                <li>memeConcept->the Far Beyond</li>
+                <li>memeConcept->the Great Journey</li>
+                <li>memeLeaderNoun->prophet</li>
+                <li>memeLeaderAdjective->bright</li>
+                <li>memeMoralist->brother</li>
+            </rulesStrings>
+        </generalRules>
+        <descriptionMaker>
+            <patterns>
+                <li><def>TheistMyth</def></li>
+                <li><def>TheistFounder</def></li>
+            </patterns>
+            <constants>
+                <li><key>structure_theist</key><value>true</value></li>
+                <li><key>structure_theistAbstract</key><value>true</value></li>
+            </constants>
+        </descriptionMaker>
+    </MemeDef>
+
+    <!-- The Great Journey -->
+
+    <MemeDef>
+        <defName>FCP_Meme_Great_Journey</defName>
+        <label>the Great Journey</label>
+        <description>Jason Bright saw the Far Beyond in his visions and was told how to reach it. The old REPCONN rockets will carry the flock away from the barbarity of the wasteland, away from the smoothskins who shoot ghouls on sight. Until the holy fire lifts them, the faithful pray, keep the peace among themselves, and wait for the ones the Creator sends to help.</description>
+        <iconPath>UI/Ideoligions/Universal/StarsA</iconPath>
+        <groupDef>Misc</groupDef>
+        <impact>2</impact>
+        <randomizationSelectionWeightFactor>0</randomizationSelectionWeightFactor>
+        <hiddenInChooseMemes>true</hiddenInChooseMemes>
+        <requireOne>
+            <li><li>Charity_Important</li></li>
+            <li><li>Execution_Horrible</li></li>
+            <li><li>Slavery_Abhorrent</li></li>
+            <li><li>Cannibalism_Abhorrent</li></li>
+            <li><li>Corpses_DontCare</li></li>
+            <li><li>Nudity_Male_UncoveredGroinDisapproved</li></li>
+            <li><li>Nudity_Female_UncoveredGroinOrChestDisapproved</li></li>
+        </requireOne>
+        <requiredRituals>
+            <li>
+                <precept>LeaderSpeech</precept>
+                <pattern>LeaderSpeech</pattern>
+            </li>
+        </requiredRituals>
+    </MemeDef>
+
+</Defs>

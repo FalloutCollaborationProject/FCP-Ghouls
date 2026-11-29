@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!--__________ Factions __________-->
+
+    <!-- Bright Brotherhood -->
+
+    <FactionDef ParentName="FactionBase">
+        <defName>FCP_Faction_Bright_Brotherhood</defName>
+        <label>Bright Brotherhood</label>
+        <description>A flock of ghouls led by Jason Bright, a glowing one who never lost his mind. They hold the old REPCONN test site in the mountains and spend their days restoring its rockets for the Great Journey, a flight to the Far Beyond that the Creator promised Jason in his visions. They want nothing from the wasteland except to leave it, and they keep their guns for the Nightkin and anyone who shoots first.</description>
+        <basicMemberKind>FCP_Pawnkind_Bright_Follower</basicMemberKind>
+        <colorSpectrum>
+            <li>(0.45, 0.85, 0.30)</li>
+        </colorSpectrum>
+        <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+        <pawnSingular>Bright follower</pawnSingular>
+        <pawnsPlural>Bright followers</pawnsPlural>
+        <categoryTag>Outlander</categoryTag>
+        <settlementGenerationWeight>0.001</settlementGenerationWeight>
+        <requiredCountAtGameStart>1</requiredCountAtGameStart>
+        <maxCountAtGameStart>1</maxCountAtGameStart>
+        <canSiege>false</canSiege>
+        <canStageAttacks>true</canStageAttacks>
+        <leaderTitle>prophet</leaderTitle>
+        <fixedLeaderKinds>
+            <li>FCP_Unique_Pawnkind_Jason_Bright</li>
+        </fixedLeaderKinds>
+        <factionIconPath>World/WorldObjects/Expanding/Town</factionIconPath>
+        <techLevel>Industrial</techLevel>
+        <fixedName>Bright Brotherhood</fixedName>
+        <settlementNameMaker>NamerSettlementOutlander</settlementNameMaker>
+        <allowedCultures>
+            <li MayRequire="Rick.FCP.Wastelanders">FCP_Culture_Wastelander</li>
+        </allowedCultures>
+
+        <!--__________ Ideology __________-->
+
+        <fixedIdeo>true</fixedIdeo>
+        <ideoName>The Great Journey</ideoName>
+        <ideoDescription>The Creator showed Jason Bright the Far Beyond, a place of light and healing past the sky. When the rockets are ready the flock will ride the holy fire there and leave the wasteland behind for good. Until then we pray, keep the peace, and make room for anyone the Creator sends to help.</ideoDescription>
+        <forcedMemes>
+            <!-- Structure -->
+            <li MayRequire="Ludeon.RimWorld.Ideology">FCP_Structure_Bright_Brotherhood</li>
+            <!-- Memes -->
+            <li MayRequire="Ludeon.RimWorld.Ideology">FCP_Meme_Great_Journey</li>
+        </forcedMemes>
+        <requiredPreceptsOnly>true</requiredPreceptsOnly>
+
+        <!--__________ Backstories __________-->
+
+        <backstoryFilters>
+            <li>
+                <categories>
+                    <li>FCP_Backstory_Bright_Follower</li>
+                    <li>FCP_Backstory_Bright_Follower_Child</li>
+                </categories>
+            </li>
+        </backstoryFilters>
+
+        <!--__________ Kinds __________-->
+
+        <visitorTraderKinds>
+            <li>Visitor_Outlander_Standard</li>
+        </visitorTraderKinds>
+        <baseTraderKinds>
+            <li>Base_Outlander_Standard</li>
+        </baseTraderKinds>
+        <allowedArrivalTemperatureRange>-40~50</allowedArrivalTemperatureRange>
+        <maxPawnCostPerTotalPointsCurve>
+            <points>
+                <li>(0,35)</li>
+                <li>(70, 50)</li>
+                <li>(700, 100)</li>
+                <li>(1300, 150)</li>
+                <li>(100000, 10000)</li>
+            </points>
+        </maxPawnCostPerTotalPointsCurve>
+
+        <!--__________ Group Makers __________-->
+
+        <pawnGroupMakers>
+
+            <!-- Faithful -->
+
+            <li Class="FCP.Core.GroupMakerWithCustomChar">
+                <kindDef>Combat</kindDef>
+                <disallowedStrategies>
+                    <li>EmergeFromWater</li>
+                </disallowedStrategies>
+                <options>
+                    <FCP_Pawnkind_Bright_Follower>10</FCP_Pawnkind_Bright_Follower>
+                </options>
+                <characterDefs>
+                    <li>FCP_Character_Bright_Harland</li>
+                </characterDefs>
+                <characterChance>0.10</characterChance>
+            </li>
+
+            <!-- Pilgrims -->
+
+            <li>
+                <kindDef>Peaceful</kindDef>
+                <options>
+                    <FCP_Pawnkind_Bright_Follower>10</FCP_Pawnkind_Bright_Follower>
+                </options>
+            </li>
+
+            <!-- REPCONN Flock -->
+
+            <li Class="FCP.Core.GroupMakerWithCustomChar">
+                <kindDef>Settlement</kindDef>
+                <options>
+                    <FCP_Pawnkind_Bright_Follower>10</FCP_Pawnkind_Bright_Follower>
+                </options>
+                <characterDefs>
+                    <li>FCP_Character_Bright_Jason_Bright</li>
+                    <li>FCP_Character_Bright_Chris_Haversam</li>
+                    <li>FCP_Character_Bright_Harland</li>
+                </characterDefs>
+                <characterChance>0.35</characterChance>
+            </li>
+        </pawnGroupMakers>
+        <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+        <naturalEnemy>false</naturalEnemy>
+        <permanentEnemy>false</permanentEnemy>
+        <modExtensions>
+            <!-- Faction tab label -->
+            <li Class="FCP.Factions.FactionExtension_FlavorOverride">
+                <newLabel>Ghoul Faithful</newLabel>
+                <preferFactionLeaderTitle>true</preferFactionLeaderTitle>
+            </li>
+            <!-- Walk in, no drop pods -->
+            <li Class="FCP.Factions.FactionExtension_BannedArrivalModes">
+                <arrivalModes>
+                    <li>EdgeDrop</li>
+                    <li>EdgeDropGroups</li>
+                    <li>CenterDrop</li>
+                    <li>RandomDrop</li>
+                </arrivalModes>
+            </li>
+            <!-- Ideology settings -->
+            <li Class="FCP.Factions.FactionExtension_FixedIdeo" MayRequire="Ludeon.RimWorld.Ideology">
+                <ideoIconDef>StarsA</ideoIconDef>
+                <ideoColorDef>Green</ideoColorDef>
+                <memberName>Bright follower</memberName>
+                <adjective>Bright</adjective>
+                <roleOverrides>
+                    <li>
+                        <preceptDef>IdeoRole_Leader</preceptDef>
+                        <newName>Prophet</newName>
+                        <disableApparelRequirements>true</disableApparelRequirements>
+                    </li>
+                    <li>
+                        <preceptDef>IdeoRole_Moralist</preceptDef>
+                        <disableApparelRequirements>true</disableApparelRequirements>
+                    </li>
+                </roleOverrides>
+            </li>
+            <!-- REPCONN Test Site -->
+            <li Class="FCP.Factions.FactionExtension_SettlementControl">
+                <maxSettlements>1</maxSettlements>
+                <preferredBiomes>
+                    <li>Desert</li>
+                    <li>AridShrubland</li>
+                </preferredBiomes>
+                <namedSettlements>
+                    <li>
+                        <name>REPCONN Test Site</name>
+                        <preferredHilliness>
+                            <li>Mountainous</li>
+                            <li>LargeHills</li>
+                        </preferredHilliness>
+                        <guaranteedCharacters>
+                            <li>FCP_Character_Bright_Jason_Bright</li>
+                            <li>FCP_Character_Bright_Chris_Haversam</li>
+                            <li>FCP_Character_Bright_Harland</li>
+                        </guaranteedCharacters>
+                    </li>
+                </namedSettlements>
+            </li>
+        </modExtensions>
+    </FactionDef>
+
+</Defs>

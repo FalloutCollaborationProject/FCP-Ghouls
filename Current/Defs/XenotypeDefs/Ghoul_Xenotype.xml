@@ -99,4 +99,25 @@
         </genes>
     </XenotypeDef>
 
+    <!-- Stable Glowing One -->
+
+    <XenotypeDef>
+        <defName>FCP_Xenotype_Ghoul_GlowingOne_Stable</defName>
+        <label>stable glowing one</label>
+        <iconPath>FCP_Ghoul/Heads/Male_Ghoul_Average_Normal_south</iconPath>
+        <description>An extremely rare glowing one whose mutation settled instead of spreading. The light stays in the skin, the mind stays whole, and the body gives off no more radiation than any other ghoul.</description>
+        <descriptionShort>Glowing ghouls that keep their minds and give off no radiation.</descriptionShort>
+        <inheritable>true</inheritable>
+        <modExtensions>
+            <li Class="FCP.Core.Ghouls.TurnFeral_ModExtension" />
+        </modExtensions>
+        <genes>
+            <li>Sterile</li>
+            <li>Beard_NoBeardOnly</li>
+            <li>FCP_Gene_ToxicHealing</li>
+            <li>FCP_Gene_Ghoul_Skin_GlowingOne</li>
+            <li>FCP_Gene_Ghoul_LongLived</li>
+        </genes>
+    </XenotypeDef>
+
 </Defs>
