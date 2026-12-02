@@ -76,7 +76,7 @@
         <apparelAllowHeadgearChance>0.5</apparelAllowHeadgearChance>
         <weaponMoney>600</weaponMoney>
         <weaponTags>
-            <li>FCP_Basic_Weapons</li>
+            <li>FCP_Pipe_Weapons</li>
         </weaponTags>
         <disallowedTraits>
         </disallowedTraits>

@@ -7,6 +7,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_FeralGhoulInfestation</defName>
+        <label>feral ghoul infestation</label>
         <rootSelectionWeight>0.8</rootSelectionWeight>
         <rootMinPoints>200</rootMinPoints>
         <defaultChallengeRating>2</defaultChallengeRating>
@@ -113,6 +114,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_GlowingOneElimination</defName>
+        <label>glowing one elimination</label>
         <rootSelectionWeight>0.6</rootSelectionWeight>
         <rootMinPoints>400</rootMinPoints>
         <defaultChallengeRating>3</defaultChallengeRating>
@@ -215,6 +217,7 @@
 
     <QuestScriptDef MayRequire="Ludeon.RimWorld.Anomaly">
         <defName>FCP_Quest_GlowingOneContainment</defName>
+        <label>glowing one containment</label>
         <rootSelectionWeight>0.5</rootSelectionWeight>
         <rootMinPoints>400</rootMinPoints>
         <defaultChallengeRating>3</defaultChallengeRating>
